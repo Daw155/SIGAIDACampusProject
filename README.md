@@ -1,1 +1,1 @@
-# SIGAIDACamputProject
+# SIGAIDACampusProject
